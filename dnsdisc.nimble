@@ -1,24 +1,24 @@
 # Package
 
 packageName   = "dnsdisc"
-version       = "0.1.1"
+version       = "0.1.2"
 author        = "Status Research & Development GmbH"
 description   = "Nim discovery library supporting EIP-1459"
 license       = "MIT or Apache License 2.0"
 
 # Dependencies
 
-requires "nim >= 2.0.10",
-  "bearssl",
-  "chronicles",
-  "chronos",
-  "eth",
-  "secp256k1",
-  "stew",
-  "testutils",
-  "unittest2",
-  "nimcrypto",
-  "results"
+requires "nim >= 2.2.0",
+  "bearssl >= 0.2.0",
+  "chronicles >= 0.12.0",
+  "chronos >= 4.0.0",
+  "eth >= 0.9.0",
+  "nimcrypto >= 0.7.0",
+  "results >= 0.5.0",
+  "secp256k1 >= 0.6.0",
+  "stew >= 0.5.0",
+  "testutils >= 0.8.0",
+  "unittest2 >= 0.2.0"
 
 when withDir(thisDir(), system.fileExists("nimbus-build-system.paths")):
   if getEnv("NIMBUS_BUILD_SYSTEM") == "yes":

@@ -16,3 +16,4 @@ jobs:
     uses: status-im/nimbus-common-workflow/.github/workflows/common.yml@minver
     with:
       install-command: 'nimble --resolver:minver install -y --depsOnly'
+      nim-versions: '["version-2-2", "version-2-4", "devel"]'
